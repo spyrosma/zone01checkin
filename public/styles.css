@@ -1,0 +1,84 @@
+/* public/style.css */
+
+body {
+    background: #0d1117;
+    color: #c9d1d9;             /* GitHub-like light text – better contrast */
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 2rem;
+    margin: 0;
+}
+
+h1 {
+    color: #58a6ff;
+}
+
+.container {
+    max-width: 1400px;
+}
+
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+}
+
+.form-control {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+}
+
+.form-control:focus {
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 0.25rem rgba(88, 166, 255, 0.25);
+}
+
+.btn-success {
+    background-color: #238636;
+    border-color: #238636;
+}
+
+.btn-outline-danger {
+    color: #f85149;
+    border-color: #f85149;
+}
+
+.btn-outline-danger:hover {
+    background-color: #f85149;
+    color: white;
+}
+
+.checked-in {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #c9d1d9;
+}
+
+.time {
+    color: #7ee787;             /* brighter green for timestamps */
+    font-size: 0.9rem;
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #238636;
+    margin-bottom: 8px;
+    background: #0d1117;        /* fallback if image fails */
+}
+
+#status {
+    min-height: 1.5rem;
+    font-weight: bold;
+}
+
+.text-muted {
+    color: #8b949e !important;  /* force better visibility */
+}
+
+/* Make sure placeholder text is readable */
+.form-control::placeholder {
+    color: #6e7681;
+}
